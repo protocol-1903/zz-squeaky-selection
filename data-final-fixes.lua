@@ -105,9 +105,9 @@ local prototypes = {
   "underground-belt",
   "unit",
   "unit-spawner",
-  "wall"
+  "wall",
 }
-    
+
 local percent = 1 - (settings.startup["selection-box-shrink-percent"].value / 100)
 local amount = settings.startup["selection-box-shrink-int"].value
 
@@ -135,12 +135,12 @@ for _, category in pairs(prototypes) do
       prototype.selection_box = {
         {
           prototype.selection_box[1][1] * percent + amount,
-          prototype.selection_box[1][2] * percent + amount
+          prototype.selection_box[1][2] * percent + amount,
         },
         {
           prototype.selection_box[2][1] * percent - amount,
-          prototype.selection_box[2][2] * percent - amount
-        }
+          prototype.selection_box[2][2] * percent - amount,
+        },
       }
     end
   end
